@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GAME ZONE</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #101020;
+  color: white;
+}
+
+header {
+  background: #191932;
+  padding: 22px 12px;
+  text-align: center;
+  border-bottom: 2px solid #00e5ff;
+}
+
+header h1 {
+  color: #00e5ff;
+  margin: 0;
+  font-size: 32px;
+}
+
+header p {
+  color: #ccc;
+}
+
+.search {
+  padding: 20px;
+  text-align: center;
+}
+
+.search input {
+  width: 95%;
+  max-width: 500px;
+  padding: 14px;
+  border-radius: 25px;
+  border: 2px solid #00e5ff;
+  font-size: 16px;
+}
+
+h2 {
+  text-align: center;
+  color: #00e5ff;
+}
+
+.games {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  padding: 15px;
+}
+
+.game {
+  background: #202040;
+  border-radius: 12px;
+  padding: 20px 8px;
+  text-align: center;
+  border: 1px solid #333;
+}
+
+.game .emoji {
+  font-size: 42px;
+}
+
+.game h3 {
+  margin: 10px 0;
+}
+
+.game button {
+  background: #00e5ff;
+  color: #101020;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #aaa;
+}
+</style>
+</head>
+
+<>
+
+<header>
+  <h1>🎮 GAME ZONE</h1>
+  <p>Your World of Online Gaming</p>
+</header>
+
+<div class="search">
+  <input
+    type="text"
+    id="search"
+    placeholder="Search your favourite game..."
+    oninput="searchGames()">
+</div>
+
+<h2>🔥 POPULAR GAMES</h2>
+
+<div class="games" id="games">
+
+  <div class="game">
+    <div class="emoji">⛏️</div>
+    <h3>Minecraft</h3>
+    <button onclick="play('Minecraft')">Play</button>
+  </div>
+
+  <div class="game">
+    <div class="emoji">🔫</div>
+    <h3>Free Fire</h3>
+    <button onclick="play('Free Fire')">Play</button>
+  </div>
+
+  <div class="game">
+    <div class="emoji">🚗</div>
+    <h3>GTA</h3>
+    <button onclick="play('GTA')">Play</button>
+  </div>
+
+  <div class="game">
+    <div class="emoji">🥷</div>
+    <h3>Hunter Assassin</h3>
+    <button onclick="play('Hunter Assassin')">Play</button>
+  </div>
+
+  <div class="game">
+    <div class="emoji">🦁</div>
+    <h3>Sheru Bhai</h3>
+    <button onclick="play('Sheru Bhai')">Play</button>
+  </div>
+
+</div>
+
+<footer>
+  <p>© 2026 GAME ZONE</p>
+  <p>Made for Gamers ❤️</p>
+</footer>
+
+<script>
+function searchGames() {
+  let value = document.getElementById("search")
+    .value.toLowerCase();
+
+  let games = document.querySelectorAll(".game");
+
+  games.forEach(function(game) {
+    game.style.display =
+      game.innerText.toLowerCase().includes(value)
+      ? "block" : "none";
+  });
+ (name + " game will be available soon!"); function play(name) {
+  alert(name + " game will be available soon!");
+}
+</script>
